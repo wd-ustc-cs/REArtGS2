@@ -1,0 +1,14 @@
+outputs/*
+.vscode/*
+__pycache__/*
+__pycache__/
+*.pyc
+data/*
+debug.sh
+debug.py
+*.slurm
+*.out
+utils/pointnet_lib/pointnet2.egg-info
+utils/pointnet_lib/dist
+utils/pointnet_lib/build
+ztosave/
